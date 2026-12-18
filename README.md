@@ -1,13 +1,12 @@
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:542A80,100:9B59B6&height=180&section=header&text=SERPENTSEC&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ECLIPSION%20HUNTER&descAlignY=58&descSize=18" width="100%"/>
 
 # 🐍 SERPENTSEC ECLIPSION HUNTER
 
 ### `Red Team | Web & Mobile Developer`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:542A80,100:9B59B6&height=180&section=header&text=SERPENTSEC&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ECLIPSION%20HUNTER&descAlignY=58&descSize=18" width="100%"/>
-
-**☀️ Espeon Mind | 🌙 Umbreon Shadow**
+☀️ **Espeon Mind** &nbsp;|&nbsp; 🌙 **Umbreon Shadow**
 
 *"Think wisely, move quietly, stay humble."*
 
@@ -17,17 +16,16 @@
 
 ## 🧑‍💻 About Me
 
-Hello! I'm **SERPENTSEC ECLIPSION HUNTER**, from **Sumatra, Indonesia**.
+Hello! I'm **SERPENTSEC ECLIPSION HUNTER** from **Sumatra, Indonesia**.
+I'm interested in cybersecurity, Red Team operations, and software development. I enjoy learning how systems work, exploring security concepts, and building web and mobile applications.
 
-I'm interested in cybersecurity, Red Team operations, and software development.
-
-I enjoy learning how systems work, exploring security concepts, and building applications for web and mobile platforms.
-
-- 🐍 Identity: SERPENTSEC ECLIPSION HUNTER
-- 📍 Origin: Sumatra, Indonesia
-- 🔐 Field: Red Team & Cybersecurity
-- 💻 Development: Web & Mobile Developer
-- 🌱 Currently learning and improving my technical skills.
+| | |
+|---|---|
+| 🐍 **Identity** | SERPENTSEC ECLIPSION HUNTER |
+| 📍 **Origin** | Sumatra, Indonesia |
+| 🔐 **Field** | Red Team & Cybersecurity |
+| 💻 **Development** | Web & Mobile Developer |
+| 🌱 **Status** | Currently learning and improving my technical skills |
 
 ---
 
@@ -35,37 +33,41 @@ I enjoy learning how systems work, exploring security concepts, and building app
 
 ### 🔐 Cybersecurity
 
-- Red Team Fundamentals
-- Web Security
-- Reconnaissance
-- Vulnerability Assessment
-- Penetration Testing Fundamentals
+`Red Team Fundamentals` • `Web Security` • `Reconnaissance` • `Vulnerability Assessment` • `Penetration Testing Fundamentals`
 
-### 💻 Programming Languages
+### 💻 Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,java,kotlin,python,c,cpp,ts" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,kotlin,python,c,cpp&theme=dark&perline=9" />
 </p>
 
 ### 🛠️ Frameworks & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=bootstrap,git,github,vscode,linux" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=bootstrap,git,github,vscode,linux&theme=dark&perline=5" />
 </p>
+
+---
+
+## 📈 Skill Proficiency
+
+| Skill | Level | Progress | Status |
+|:------|:-----:|:---------|:------:|
+| 🌐 HTML | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
+| 🎨 CSS | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
+| ⚡ JavaScript | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
+| ☕ Java | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
+| 🅱️ Bootstrap | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
 
 ---
 
 ## 🌌 My Philosophy
 
 > Intelligence without arrogance.
->
 > Stealth without recklessness.
->
 > Knowledge through continuous learning.
 
-**☀️ Espeon — Intelligence & Insight**
-
-**🌙 Umbreon — Stealth & Patience**
+☀️ **Espeon** — Intelligence & Insight &nbsp;|&nbsp; 🌙 **Umbreon** — Stealth & Patience
 
 ---
 
@@ -74,7 +76,6 @@ I enjoy learning how systems work, exploring security concepts, and building app
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="49%"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=midnight-purple&hide_border=true" width="49%"/>
 
 <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true" width="70%"/>
