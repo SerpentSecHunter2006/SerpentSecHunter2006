@@ -58,29 +58,87 @@ I'm currently at a **Junior** level in security and an **intermediate** level in
 
 > Percentages are estimates of my current proficiency and keep growing as I learn.
 
-<div align="center">
+### 📈 Overview
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-overview.svg" alt="overview" width="100%"/>
+| Area | Overall |
+|:--|:--|
+| 🔴 **Cybersecurity** | `██████░░░░` **59%** |
+| 🟣 **Web Development** | `███████░░░` **72%** |
+| 🟡 **Database & Backend** | `██████░░░░` **65%** |
+| 🟢 **Android & Mobile** | `██████░░░░` **62%** |
 
 ### 🔴 Cybersecurity
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-core.svg" alt="core" width="100%"/>
+**Core skills**
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-tools.svg" alt="tools" width="100%"/>
+| | Technology | Proficiency |
+|:-:|:--|:--|
+| 🔎 | **Reconnaissance** | `███████░░░` **70%** |
+| 🌐 | **Web Security** | `██████░░░░` **65%** |
+| 🛡️ | **Vulnerability Assessment** | `██████░░░░` **65%** |
+| 🎯 | **Penetration Testing** | `██████░░░░` **55%** |
+| 🐍 | **Red Team Fundamentals** | `██████░░░░` **60%** |
+
+**Tools**
+
+| Tool | Proficiency |
+|:--|:--|
+| <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/> | `████████░░` **75%** |
+| <img src="https://img.shields.io/badge/Nmap-09090F?style=for-the-badge"/> | `███████░░░` **70%** |
+| <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/> | `██████░░░░` **65%** |
+| <img src="https://img.shields.io/badge/Subfinder-09090F?style=for-the-badge"/> | `██████░░░░` **60%** |
+| <img src="https://img.shields.io/badge/Nuclei-09090F?style=for-the-badge"/> | `██████░░░░` **55%** |
+| <img src="https://img.shields.io/badge/SQLMap-09090F?style=for-the-badge"/> | `██████░░░░` **55%** |
+| <img src="https://img.shields.io/badge/ffuf-09090F?style=for-the-badge"/> | `██████░░░░` **55%** |
+| <img src="https://img.shields.io/badge/WPScan-09090F?style=for-the-badge"/> | `██████░░░░` **55%** |
+| <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/> | `██████░░░░` **55%** |
+| <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/> | `█████░░░░░` **50%** |
+| <img src="https://img.shields.io/badge/Hydra-09090F?style=for-the-badge"/> | `█████░░░░░` **50%** |
+| <img src="https://img.shields.io/badge/Hashcat-09090F?style=for-the-badge"/> | `████░░░░░░` **45%** |
 
 ### 🟣 Web Development
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-web.svg" alt="web" width="100%"/>
+| | Technology | Proficiency |
+|:-:|:--|:--|
+| <img src="https://skillicons.dev/icons?i=html&theme=dark" width="34"/> | **HTML** | `█████████░` **90%** |
+| <img src="https://skillicons.dev/icons?i=css&theme=dark" width="34"/> | **CSS** | `████████░░` **85%** |
+| <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="34"/> | **Bootstrap** | `████████░░` **85%** |
+| <img src="https://skillicons.dev/icons?i=js&theme=dark" width="34"/> | **JavaScript** | `████████░░` **80%** |
+| <img src="https://skillicons.dev/icons?i=php&theme=dark" width="34"/> | **PHP** | `████████░░` **80%** |
+| <img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="34"/> | **Laravel** | `████████░░` **75%** |
+| <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="34"/> | **Tailwind CSS** | `████████░░` **75%** |
+| <img src="https://skillicons.dev/icons?i=react&theme=dark" width="34"/> | **React** | `██████░░░░` **65%** |
+| <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="34"/> | **Node.js** | `██████░░░░` **65%** |
+| <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="34"/> | **TypeScript** | `██████░░░░` **55%** |
+| <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="34"/> | **C#** | `████░░░░░░` **45%** |
+| <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="34"/> | **.NET** | `████░░░░░░` **40%** |
+| <img src="https://skillicons.dev/icons?i=git&theme=dark" width="34"/> | **Git** | `████████░░` **75%** |
+| <img src="https://skillicons.dev/icons?i=github&theme=dark" width="34"/> | **GitHub** | `████████░░` **75%** |
+| <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="34"/> | **VS Code** | `█████████░` **90%** |
 
 ### 🟡 Database & Backend
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-database.svg" alt="database" width="100%"/>
+| | Technology | Proficiency |
+|:-:|:--|:--|
+| <img src="https://img.shields.io/badge/-FB7A24?style=flat-square&logo=xampp&logoColor=white" height="26"/> | **XAMPP** | `████████░░` **85%** |
+| <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="34"/> | **MySQL** | `████████░░` **80%** |
+| <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="34"/> | **Firebase** | `██████░░░░` **65%** |
+| <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="34"/> | **PostgreSQL** | `██████░░░░` **55%** |
+| <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="34"/> | **Supabase** | `██████░░░░` **55%** |
+| <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="34"/> | **MongoDB** | `█████░░░░░` **50%** |
 
 ### 🟢 Android & Mobile
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/skills-mobile.svg" alt="mobile" width="100%"/>
-
-</div>
+| | Technology | Proficiency |
+|:-:|:--|:--|
+| <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="34"/> | **Android Studio** | `████████░░` **75%** |
+| <img src="https://skillicons.dev/icons?i=java&theme=dark" width="34"/> | **Java** | `███████░░░` **70%** |
+| <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="34"/> | **Kotlin** | `███████░░░` **70%** |
+| <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="34"/> | **Flutter** | `██████░░░░` **65%** |
+| <img src="https://skillicons.dev/icons?i=dart&theme=dark" width="34"/> | **Dart** | `██████░░░░` **65%** |
+| <img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="34"/> | **Gradle** | `██████░░░░` **55%** |
+| <img src="https://skillicons.dev/icons?i=c&theme=dark" width="34"/> | **C** | `█████░░░░░` **50%** |
+| <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="34"/> | **C++** | `█████░░░░░` **50%** |
 
 ---
 
