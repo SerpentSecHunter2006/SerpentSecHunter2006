@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090F,40:542A80,100:E63946&height=220&section=header&text=SERPENTSEC&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECLIPSION%20HUNTER&descAlignY=60&descSize=20&descColor=F5C518" width="100%"/>
 
-<img src="assets/neon-cyber-serpent-crest.png" alt="SerpentSec Logo" width="180"/>
+<img src="assets/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Logo" width="180"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=C9A7FF&center=true&vCenter=true&width=520&lines=%24+whoami+%3E+Red+Team+%7C+Web+%26+Mobile+Developer;%24+echo+%22Think+wisely%2C+move+quietly%2C+stay+humble%22;%24+status+%3E+always+learning" alt="Typing SVG" />
 
@@ -18,20 +18,21 @@
 
 ## 👋 Perkenalan
 
-Halo, selamat datang di profil saya, dan terima kasih sudah berkunjung. 🙏
+Selamat datang di profil saya, dan terima kasih sudah meluangkan waktu untuk berkunjung. 🙏
 
-Perkenalkan, saya **SerpentSec Eclipsion Hunter**, berusia 19 tahun, berasal dari **Sumatera Utara, Indonesia**. Di dunia maya, saya dikenal dengan alias tersebut, dan logo di atas menggambarkan perjalanan saya.
+Perkenalkan, saya **SerpentSec Eclipsion Hunter**, yang biasa dipanggil **Serpent**. Saya berusia 19 tahun dan berasal dari **Sumatera Utara, Indonesia**. Nama ini terinspirasi dari logo di atas: ular yang gesit dan waspada, dipadukan dengan sosok Espeon dan Umbreon yang saling melengkapi.
 
 Saya menekuni dua bidang utama:
 
-- **Keamanan siber (Red Team):** saya belajar melakukan pengujian keamanan, mulai dari reconnaissance, penilaian kerentanan, sampai dasar-dasar penetration testing, dengan izin dan secara etis.
-- **Pengembangan perangkat lunak:** saya membangun aplikasi **web** (HTML, CSS, JavaScript, PHP, Laravel, React, Node.js) dan **Android** (Java, Kotlin, Flutter).
+- **Keamanan siber (Red Team):** belajar menguji keamanan sistem, mulai dari reconnaissance, penilaian kerentanan, hingga dasar-dasar penetration testing, selalu dengan izin dan secara etis.
+- **Pengembangan perangkat lunak:** membangun aplikasi **web** (HTML, CSS, JavaScript, PHP, Laravel, React, Node.js) dan **Android** (Java, Kotlin, Flutter).
 
-Posisi saya saat ini adalah **Junior** di bidang keamanan, dan level menengah di pengembangan web serta Android. Saya masih terus belajar, terbuka untuk kritik, dan senang berdiskusi atau berkolaborasi. Silakan hubungi saya kapan saja. 😊
+Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah di pengembangan web serta Android. Saya masih terus belajar, terbuka untuk masukan, dan senang berdiskusi atau berkolaborasi. Silakan hubungi saya kapan saja. 😊
 
 | | |
 |:--|:--|
-| 🌗 **Alias** | SerpentSec Eclipsion Hunter |
+| 👤 **Nama** | SerpentSec Eclipsion Hunter |
+| 🐍 **Panggilan** | Serpent |
 | 🎂 **Usia** | 19 tahun |
 | 📍 **Asal** | Sumatera Utara, Indonesia |
 | 🔐 **Keahlian utama** | Red Team & Cybersecurity (Junior) |
