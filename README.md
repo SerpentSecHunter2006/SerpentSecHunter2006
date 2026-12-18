@@ -31,33 +31,67 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 
 ## ⚔️ Skills & Technologies
 
-### 🔐 Cybersecurity
+### 🔐 Hacking & Cybersecurity
 
-`Red Team Fundamentals` • `Web Security` • `Reconnaissance` • `Vulnerability Assessment` • `Penetration Testing Fundamentals`
+**Focus:** `Red Team Fundamentals` • `Web Security` • `Reconnaissance` • `Vulnerability Assessment` • `Penetration Testing Fundamentals`
 
-### 💻 Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,kotlin,python,c,cpp&theme=dark&perline=9" />
+<p>
+<img src="https://img.shields.io/badge/Burp_Suite-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Nmap-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Nikto-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Nuclei-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Xray-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Dirb-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Dirsearch-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ParamSpider-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ffuf-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SQLMap-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/WPScan-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Kali_Linux-542A80?style=for-the-badge&logo=kalilinux&logoColor=white" />
 </p>
 
-### 🛠️ Frameworks & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=bootstrap,git,github,vscode,linux&theme=dark&perline=5" />
-</p>
+| Tool | Level | Progress | Status |
+|:-----|:-----:|:---------|:------:|
+| 🕷️ Burp Suite | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 📡 Nmap | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
+| 🔎 Nikto | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| ☢️ Nuclei | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 🧪 Xray | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 📂 Dirb | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 🗂️ Dirsearch | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
+| 🧩 ParamSpider | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| ⚡ ffuf | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 💉 SQLMap | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🔌 WPScan | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 
 ---
 
-## 📈 Skill Proficiency
+### 🌐 Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,git,github,vscode&theme=dark&perline=8" />
+</p>
 
 | Skill | Level | Progress | Status |
 |:------|:-----:|:---------|:------:|
-| 🌐 HTML | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
-| 🎨 CSS | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
-| ⚡ JavaScript | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
-| ☕ Java | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
-| 🅱️ Bootstrap | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Junior |
+| 🌐 HTML | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
+| 🎨 CSS | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
+| ⚡ JavaScript | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
+| 🅱️ Bootstrap | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
+| 🔷 TypeScript | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Learning |
+
+---
+
+### 📱 Android Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle&theme=dark&perline=4" />
+</p>
+
+| Skill | Level | Progress | Status |
+|:------|:-----:|:---------|:------:|
+| ☕ Java | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
+| 🟪 Kotlin | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 
 ---
 
@@ -91,6 +125,8 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 `LEARN` • `ANALYZE` • `TEST` • `IMPROVE`
 
 **Always learning. Always improving.**
+
+<img src="https://img.shields.io/badge/Always-Learning-9B59B6?style=for-the-badge" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B59B6,50:542A80,100:09090F&height=100&section=footer" width="100%"/>
 
