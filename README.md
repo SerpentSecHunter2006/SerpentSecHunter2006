@@ -1,189 +1,45 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090F,40:542A80,100:E63946&height=220&section=header&text=SERPENTSEC&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECLIPSION%20HUNTER&descAlignY=60&descSize=20&descColor=F5C518" width="100%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Neon Cyber Serpent Crest" width="240"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1200&color=C9A7FF&center=true&vCenter=true&width=520&height=30&lines=Red+Team+%7C+Web+%26+Android+Developer;Think+wisely%2C+move+quietly%2C+stay+humble" alt="Typing SVG" />
-
-☀️ **Espeon Mind** &nbsp;✦&nbsp; 🌙 **Umbreon Shadow**
-
-<img src="https://img.shields.io/badge/RED_TEAM-E63946?style=for-the-badge&logo=hackthebox&logoColor=white" />
-<img src="https://img.shields.io/badge/WEB_DEV-9B59B6?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/ANDROID_DEV-F5C518?style=for-the-badge&logo=android&logoColor=09090F" />
-
-</div>
-
----
-
-## 👋 About Me
-
-Welcome to my profile, and thank you for stopping by. 🙏
-
-I'm **SerpentSec Eclipsion Hunter**, but you can call me **Serpent**. I'm 19 years old and I come from **North Sumatra, Indonesia**. My name is inspired by the crest above: a sharp, watchful serpent standing between Espeon and Umbreon, two opposites that complete each other.
-
-I focus on two main areas:
-
-- **Cybersecurity (Red Team):** learning to test the security of systems through reconnaissance, vulnerability assessment and the fundamentals of penetration testing, always with permission and ethically.
-- **Software development:** building **web** and **Android** applications.
-
-I'm currently at a **Junior** level in security and an **intermediate** level in web and Android development. I'm still learning, open to feedback, and always happy to discuss ideas or collaborate.
-
-| | |
-|:--|:--|
-| 👤 **Name** | SerpentSec Eclipsion Hunter |
-| 🐍 **Nickname** | Serpent |
-| 🎂 **Age** | 19 |
-| 📍 **From** | North Sumatra, Indonesia |
-| 🔐 **Main focus** | Red Team & Cybersecurity (Junior) |
-| 💻 **Development** | Web & Android Developer |
-| 🌱 **Status** | Always learning |
-
----
-
-## 🎨 The Meaning Behind the Crest
-
-| Element | Meaning |
-|:--|:--|
-| 🐍 **Red serpent (top)** | **Serpent**: agility and precision, fast but careful |
-| 🟣 **Espeon (left, purple)** | **Espeon Mind**: sharp, analytical and humble thinking |
-| ⚫ **Umbreon (right, black and gold)** | **Umbreon Shadow**: calm, patience and moving quietly |
-| 🔒 **Shield and padlock (center)** | Defense: protecting and strengthening systems |
-| 🌗 **Eclipse** | Two sides in balance: light (Espeon) and shadow (Umbreon) |
-| 🔴 **Hunter** | A hunter of security flaws, in order to make systems stronger |
-
----
-
-## ⚔️ Skills & Technologies
-
-> Percentages are estimates of my current proficiency and keep growing as I learn.
-
-### 📈 Overview
-
-| Area | Overall |
-|:--|:--|
-| 🔴 Cybersecurity | `██████░░░░` **59%** |
-| 🟣 Web Development | `███████░░░` **72%** |
-| 🟡 Database & Backend | `██████░░░░` **65%** |
-| 🟢 Android & Mobile | `██████░░░░` **62%** |
-
-### 🔴 Cybersecurity
-
-**Core skills**
-
-| Technology | Proficiency |
-|:--|:--|
-| Reconnaissance | `███████░░░` **70%** |
-| Web Security | `██████░░░░` **65%** |
-| Vulnerability Assessment | `██████░░░░` **65%** |
-| Penetration Testing | `██████░░░░` **55%** |
-| Red Team Fundamentals | `██████░░░░` **60%** |
-
-**Tools**
-
-| Technology | Proficiency |
-|:--|:--|
-| Kali Linux | `████████░░` **75%** |
-| Nmap | `███████░░░` **70%** |
-| Burp Suite | `██████░░░░` **65%** |
-| Subfinder | `██████░░░░` **60%** |
-| Nuclei | `██████░░░░` **55%** |
-| SQLMap | `██████░░░░` **55%** |
-| ffuf | `██████░░░░` **55%** |
-| WPScan | `██████░░░░` **55%** |
-| Wireshark | `██████░░░░` **55%** |
-| Metasploit | `█████░░░░░` **50%** |
-| Hydra | `█████░░░░░` **50%** |
-| Hashcat | `████░░░░░░` **45%** |
-
-### 🟣 Web Development
-
-| Technology | Proficiency |
-|:--|:--|
-| HTML | `█████████░` **90%** |
-| CSS | `████████░░` **85%** |
-| Bootstrap | `████████░░` **85%** |
-| JavaScript | `████████░░` **80%** |
-| PHP | `████████░░` **80%** |
-| Laravel | `████████░░` **75%** |
-| Tailwind CSS | `████████░░` **75%** |
-| React | `██████░░░░` **65%** |
-| Node.js | `██████░░░░` **65%** |
-| TypeScript | `██████░░░░` **55%** |
-| C# | `████░░░░░░` **45%** |
-| .NET | `████░░░░░░` **40%** |
-
-**Dev tools**
-
-| Technology | Proficiency |
-|:--|:--|
-| Git & GitHub | `████████░░` **75%** |
-| VS Code | `█████████░` **90%** |
-
-### 🟡 Database & Backend
-
-| Technology | Proficiency |
-|:--|:--|
-| XAMPP | `████████░░` **85%** |
-| MySQL | `████████░░` **80%** |
-| Firebase | `██████░░░░` **65%** |
-| PostgreSQL | `██████░░░░` **55%** |
-| Supabase | `██████░░░░` **55%** |
-| MongoDB | `█████░░░░░` **50%** |
-
-### 🟢 Android & Mobile
-
-| Technology | Proficiency |
-|:--|:--|
-| Android Studio | `████████░░` **75%** |
-| Java | `███████░░░` **70%** |
-| Kotlin | `███████░░░` **70%** |
-| Flutter | `██████░░░░` **65%** |
-| Dart | `██████░░░░` **65%** |
-| Gradle | `██████░░░░` **55%** |
-| C | `█████░░░░░` **50%** |
-| C++ | `█████░░░░░` **50%** |
-
----
-
-## 🌌 Philosophy
-
-> *Intelligence without arrogance.*
-> *Stealth without recklessness.*
-> *Knowledge through continuous learning.*
-
-☀️ **Espeon**: Intelligence & Insight &nbsp;✦&nbsp; 🌙 **Umbreon**: Calm & Patience
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&title_color=C9A7FF&icon_color=F5C518" width="420"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true&title_color=C9A7FF" width="420"/>
-
-<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" width="500"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SerpentSecHunter2006&bg_color=09090F&color=9B59B6&line=E63946&point=F5C518&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🌗 SERPENTSEC ECLIPSION HUNTER
-
-`LEARN` • `ANALYZE` • `TEST` • `IMPROVE`
-
-<img src="https://img.shields.io/badge/Thanks_for_visiting-F5C518?style=for-the-badge&labelColor=09090F" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:542A80,100:09090F&height=120&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 398" width="800" height="398" font-family="Segoe UI,Helvetica,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="1" y="1" width="798" height="396" rx="18" fill="#0D0B1A" stroke="#FF7A59" stroke-opacity=".45" stroke-width="2"/>
+<text x="400" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" letter-spacing="1">ANDROID & MOBILE</text>
+<line x1="340" y1="48" x2="460" y2="48" stroke="#FF7A59" stroke-width="3" stroke-linecap="round"/>
+<circle cx="100" cy="118" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="100" cy="118" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="188.5 251.3" transform="rotate(-90 100 118)"/>
+<g transform="translate(85,103) scale(1.25)"><path d="M19.2693 10.3368c-.3321 0-.6026.2705-.6026.6031v9.8324h-1.7379l-3.3355-6.9396c.476-.5387.6797-1.286.5243-2.0009a2.2862 2.2862 0 0 0-1.2893-1.6248v-.8124c.0121-.2871-.1426-.5787-.4043-.7407-.1391-.0825-.2884-.1234-.4402-.1234a.8478.8478 0 0 0-.4318.1182c-.2701.1671-.4248.4587-.4123.7662l-.0003.721c-1.0149.3668-1.6619 1.4153-1.4867 2.5197a2.282 2.282 0 0 0 .5916 1.2103l-3.2096 6.9064H4.0928c-1.0949-.007-1.9797-.8948-1.9832-1.9896V5.016c-.0055 1.1024.8836 2.0006 1.9859 2.0062a2.024 2.024 0 0 0 .1326-.0037h14.7453s2.5343-.2189 2.8619 1.5392c-.2491.0287-.4449.2321-.4449.4889 0 .7115-.5791 1.2901-1.3028 1.2901h-.8183zM17.222 22.5366c.2347.4837.0329 1.066-.4507 1.3007-.1296.0629-.2666.0895-.4018.0927a.9738.9738 0 0 1-.3194-.0455c-.024-.0078-.046-.0209-.0694-.0305a.9701.9701 0 0 1-.2277-.1321c-.0247-.0192-.0495-.038-.0724-.0598-.0825-.0783-.1574-.1672-.21-.2757l-1.2554-2.6143-1.5585-3.2452a.7725.7725 0 0 0-.6995-.4443h-.0024a.792.792 0 0 0-.7083.4443l-1.5109 3.2452-1.2321 2.6464a.9722.9722 0 0 1-.7985.5795c-.0626.0053-.1238-.0024-.185-.0087-.0344-.0036-.069-.0053-.1025-.0124-.0489-.0103-.0954-.0278-.142-.0452-.0301-.0113-.0613-.0197-.0901-.0339-.0496-.0244-.0948-.0565-.1397-.0889-.0217-.0156-.0457-.0275-.0662-.045a.9862.9862 0 0 1-.1695-.1844.9788.9788 0 0 1-.0708-.9852l.8469-1.8223 3.2676-7.0314a1.7964 1.7964 0 0 1-.7072-1.1637c-.1555-.9799.5129-1.9003 1.4928-2.0559V9.3946a.3542.3542 0 0 1 .1674-.3155.3468.3468 0 0 1 .3541 0 .354.354 0 0 1 .1674.3155v1.159l.0129.0064a1.8028 1.8028 0 0 1 1.2878 1.378 1.7835 1.7835 0 0 1-.6439 1.7836l3.3889 7.0507.8481 1.7643zM12.9841 12.306c.0042-.6081-.4854-1.1044-1.0935-1.1085a1.1204 1.1204 0 0 0-.7856.3219 1.101 1.101 0 0 0-.323.7716c-.0042.6081.4854 1.1044 1.0935 1.1085h.0077c.6046 0 1.0967-.488 1.1009-1.0935zm-1.027 5.2768c-.1119.0005-.2121.0632-.2571.1553l-1.4127 3.0342h3.3733l-1.4564-3.0328a.274.274 0 0 0-.2471-.1567zm8.1432-6.7459l-.0129-.0001h-.8177a.103.103 0 0 0-.103.103v12.9103a.103.103 0 0 0 .0966.103h.8435c.9861-.0035 1.7836-.804 1.7836-1.79V9.0468c0 .9887-.8014 1.7901-1.7901 1.7901zM2.6098 5.0161v.019c.0039.816.6719 1.483 1.4874 1.4869a12.061 12.061 0 0 1 .1309-.0034h1.1286c.1972-1.315.7607-2.525 1.638-3.4859H4.0993c-.9266.0031-1.6971.6401-1.9191 1.4975.2417.0355.4296.235.4296.4859zm6.3381-2.8977L7.9112.3284a.219.219 0 0 1 0-.2189A.2384.2384 0 0 1 8.098 0a.219.219 0 0 1 .1867.1094l1.0496 1.8158a6.4907 6.4907 0 0 1 5.3186 0L15.696.1094a.2189.2189 0 0 1 .3734.2189l-1.0302 1.79c1.6671.9125 2.7974 2.5439 3.0975 4.4018l-12.286-.0014c.3004-1.8572 1.4305-3.488 3.0972-4.4003zm5.3774 2.6202a.515.515 0 0 0 .5271.5028.515.515 0 0 0 .5151-.5151.5213.5213 0 0 0-.8885-.367.5151.5151 0 0 0-.1537.3793zm-5.7178-.0067a.5151.5151 0 0 0 .5207.5095.5086.5086 0 0 0 .367-.1481.5215.5215 0 1 0-.734-.7341.515.515 0 0 0-.1537.3727z" fill="#ECE8FF"/></g>
+<text x="100" y="186" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Android Studio</text>
+<text x="100" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">75%</text>
+<circle cx="300" cy="118" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="300" cy="118" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="175.9 251.3" transform="rotate(-90 300 118)"/>
+<g transform="translate(285,103) scale(1.25)"><path d="M11.915 0 11.7.215C9.515 2.4 7.47 6.39 6.046 10.483c-1.064 1.024-3.633 2.81-3.711 3.551-.093.87 1.746 2.611 1.55 3.235-.198.625-1.304 1.408-1.014 1.939.1.188.823.011 1.277-.491a13.389 13.389 0 0 0-.017 2.14c.076.906.27 1.668.643 2.232.372.563.956.911 1.667.911.397 0 .727-.114 1.024-.264.298-.149.571-.33.91-.5.68-.34 1.634-.666 3.53-.604 1.903.062 2.872.39 3.559.704.687.314 1.15.664 1.925.664.767 0 1.395-.336 1.807-.9.412-.563.631-1.33.72-2.24.06-.623.055-1.32 0-2.066.454.45 1.117.604 1.213.424.29-.53-.816-1.314-1.013-1.937-.198-.624 1.642-2.366 1.549-3.236-.08-.748-2.707-2.568-3.748-3.586C16.428 6.374 14.308 2.394 12.13.215zm.175 6.038a2.95 2.95 0 0 1 2.943 2.942 2.95 2.95 0 0 1-2.943 2.943A2.95 2.95 0 0 1 9.148 8.98a2.95 2.95 0 0 1 2.942-2.942zM8.685 7.983a3.515 3.515 0 0 0-.145.997c0 1.951 1.6 3.55 3.55 3.55 1.95 0 3.55-1.598 3.55-3.55 0-.329-.046-.648-.132-.951.334.095.64.208.915.336a42.699 42.699 0 0 1 2.042 5.829c.678 2.545 1.01 4.92.846 6.607-.082.844-.29 1.51-.606 1.94-.315.431-.713.651-1.315.651-.593 0-.932-.27-1.673-.61-.741-.338-1.825-.694-3.792-.758-1.974-.064-3.073.293-3.821.669-.375.188-.659.373-.911.5s-.466.2-.752.2c-.53 0-.876-.209-1.16-.64-.285-.43-.474-1.101-.545-1.948-.141-1.693.176-4.069.823-6.614a43.155 43.155 0 0 1 1.934-5.783c.348-.167.749-.31 1.192-.425zm-3.382 4.362a.216.216 0 0 1 .13.031c-.166.56-.323 1.116-.463 1.665a33.849 33.849 0 0 0-.547 2.555 3.9 3.9 0 0 0-.2-.39c-.58-1.012-.914-1.642-1.16-2.08.315-.24 1.679-1.755 2.24-1.781zm13.394.01c.562.027 1.926 1.543 2.24 1.783-.246.438-.58 1.068-1.16 2.08a4.428 4.428 0 0 0-.163.309 32.354 32.354 0 0 0-.562-2.49 40.579 40.579 0 0 0-.482-1.652.216.216 0 0 1 .127-.03z" fill="#ECE8FF"/></g>
+<text x="300" y="186" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Java</text>
+<text x="300" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">70%</text>
+<circle cx="500" cy="118" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="500" cy="118" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="175.9 251.3" transform="rotate(-90 500 118)"/>
+<g transform="translate(485,103) scale(1.25)"><path d="M24 24H0V0h24L12 12Z" fill="#ECE8FF"/></g>
+<text x="500" y="186" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Kotlin</text>
+<text x="500" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">70%</text>
+<circle cx="700" cy="118" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="700" cy="118" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4 251.3" transform="rotate(-90 700 118)"/>
+<g transform="translate(685,103) scale(1.25)"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z" fill="#ECE8FF"/></g>
+<text x="700" y="186" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Flutter</text>
+<text x="700" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">65%</text>
+<circle cx="100" cy="283" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="100" cy="283" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="163.4 251.3" transform="rotate(-90 100 283)"/>
+<g transform="translate(85,268) scale(1.25)"><path d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z" fill="#ECE8FF"/></g>
+<text x="100" y="351" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Dart</text>
+<text x="100" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">65%</text>
+<circle cx="300" cy="283" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="300" cy="283" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="138.2 251.3" transform="rotate(-90 300 283)"/>
+<g transform="translate(285,268) scale(1.25)"><path d="M22.695 4.297a3.807 3.807 0 0 0-5.29-.09.368.368 0 0 0 0 .533l.46.47a.363.363 0 0 0 .474.032 2.182 2.182 0 0 1 2.86 3.291c-3.023 3.02-7.056-5.447-16.211-1.083a1.24 1.24 0 0 0-.534 1.745l1.571 2.713a1.238 1.238 0 0 0 1.681.461l.037-.02-.029.02.688-.384a16.083 16.083 0 0 0 2.193-1.635.384.384 0 0 1 .499-.016.357.357 0 0 1 .016.534 16.435 16.435 0 0 1-2.316 1.741H8.77l-.696.39a1.958 1.958 0 0 1-.963.25 1.987 1.987 0 0 1-1.726-.989L3.9 9.696C1.06 11.72-.686 15.603.26 20.522a.363.363 0 0 0 .354.296h1.675a.363.363 0 0 0 .37-.331 2.478 2.478 0 0 1 4.915 0 .36.36 0 0 0 .357.317h1.638a.363.363 0 0 0 .357-.317 2.478 2.478 0 0 1 4.914 0 .363.363 0 0 0 .358.317h1.627a.363.363 0 0 0 .363-.357c.037-2.294.656-4.93 2.42-6.25 6.108-4.57 4.502-8.486 3.088-9.9zm-6.229 6.901l-1.165-.584a.73.73 0 1 1 1.165.587z" fill="#ECE8FF"/></g>
+<text x="300" y="351" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Gradle</text>
+<text x="300" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">55%</text>
+<circle cx="500" cy="283" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="500" cy="283" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="125.7 251.3" transform="rotate(-90 500 283)"/>
+<g transform="translate(485,268) scale(1.25)"><path d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#ECE8FF"/></g>
+<text x="500" y="351" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">C</text>
+<text x="500" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">50%</text>
+<circle cx="700" cy="283" r="40" fill="none" stroke="#2A2540" stroke-width="8"/>
+<circle cx="700" cy="283" r="40" fill="none" stroke="#FF7A59" stroke-width="8" stroke-linecap="round" stroke-dasharray="125.7 251.3" transform="rotate(-90 700 283)"/>
+<g transform="translate(685,268) scale(1.25)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#ECE8FF"/></g>
+<text x="700" y="351" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">C++</text>
+<text x="700" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#FF7A59">50%</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozN2Y1MDQxYi0xNzc1LTQwM2ItOWJmYy0xNGUyZjZkOGJhMzkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKFjD/QjO4DOL4U1sXvxmkgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmOWQ1ZTc3Mi00ZmU3LTQwZTgtYTg1OC0xYjQxODk4MGE4MGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/zn74G7NC6aZaXqHv3i7SgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggrgPBC+bg4XRlBHAYb9ADnGky5jbwgBBXNnyNKcbMRbakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaL8aEJ/F7Hf7vg6D/pIK+ioAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMZnbj4OgQ8MmzIGxkpb70pgMPQ1cAJoGSdVo6OST98bZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS1oZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM3ZjUwNDFiLTE3NzUtNDAzYi05YmZjLTE0ZTJmNmQ4YmEzOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ3ZDdiYTNjLWM3NmMtNGVmMy1hYTVkLWUxZTY4YzVjMmU4ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCuA8EL5uDhdGUEcBhv0AOcaTLmNvCAEFc2fI0pxsxFtqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXFB4vdQFboHN+NtxNoo3s2wLfktxWmxxbYc3VoMNfdaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggjQDWxWattgLU4/E5P7ub98Ly53G0vnTTCgTpuwEKuRl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCLdNULGFlHVsOE/ZUsY3Q28lWcU+ONe4A83Zz2QginhJqKkjB+SPqoYSqcIv+QjVGgIUoO8SIvXKJPiQlNSDw8=</c2pa:manifest></metadata></svg>
