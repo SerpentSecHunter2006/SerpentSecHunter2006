@@ -4,17 +4,13 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Logo" width="220"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=C9A7FF&center=true&vCenter=true&width=700&height=30&lines=Red+Team+%7C+Web+%26+Android+Developer;Think+wisely%2C+move+quietly%2C+stay+humble;Always+learning" alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Neon Cyber Serpent Crest" width="240"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1200&color=C9A7FF&center=true&vCenter=true&width=520&height=30&lines=Red+Team+%7C+Web+%26+Android+Developer;Think+wisely%2C+move+quietly%2C+stay+humble" alt="Typing SVG" />
 
 ☀️ **Espeon Mind** &nbsp;✦&nbsp; 🌙 **Umbreon Shadow**
-
-<br/>
 
 <img src="https://img.shields.io/badge/RED_TEAM-E63946?style=for-the-badge&logo=hackthebox&logoColor=white" />
 <img src="https://img.shields.io/badge/WEB_DEV-9B59B6?style=for-the-badge&logo=html5&logoColor=white" />
@@ -24,139 +20,159 @@
 
 ---
 
-## 👋 Perkenalan
+## 👋 About Me
 
-Selamat datang di profil saya, dan terima kasih sudah meluangkan waktu untuk berkunjung. 🙏
+Welcome to my profile, and thank you for stopping by. 🙏
 
-Perkenalkan, saya **SerpentSec Eclipsion Hunter**, yang biasa dipanggil **Serpent**. Saya berusia 19 tahun dan berasal dari **Sumatera Utara, Indonesia**. Nama ini terinspirasi dari logo di atas: ular yang gesit dan waspada, dipadukan dengan sosok Espeon dan Umbreon yang saling melengkapi.
+I'm **SerpentSec Eclipsion Hunter**, but you can call me **Serpent**. I'm 19 years old and I come from **North Sumatra, Indonesia**. My name is inspired by the crest above: a sharp, watchful serpent standing between Espeon and Umbreon, two opposites that complete each other.
 
-Saya menekuni dua bidang utama:
+I focus on two main areas:
 
-- **Keamanan siber (Red Team):** belajar menguji keamanan sistem, mulai dari reconnaissance, penilaian kerentanan, hingga dasar-dasar penetration testing, selalu dengan izin dan secara etis.
-- **Pengembangan perangkat lunak:** membangun aplikasi **web** dan **Android**.
+- **Cybersecurity (Red Team):** learning to test the security of systems through reconnaissance, vulnerability assessment and the fundamentals of penetration testing, always with permission and ethically.
+- **Software development:** building **web** and **Android** applications.
 
-Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah di pengembangan web serta Android. Saya masih terus belajar, terbuka untuk masukan, dan senang berdiskusi atau berkolaborasi. 😊
+I'm currently at a **Junior** level in security and an **intermediate** level in web and Android development. I'm still learning, open to feedback, and always happy to discuss ideas or collaborate.
 
 | | |
 |:--|:--|
-| 👤 **Nama** | SerpentSec Eclipsion Hunter |
-| 🐍 **Panggilan** | Serpent |
-| 🎂 **Usia** | 19 tahun |
-| 📍 **Asal** | Sumatera Utara, Indonesia |
-| 🔐 **Keahlian utama** | Red Team & Cybersecurity (Junior) |
-| 💻 **Pengembangan** | Web & Android Developer |
-| 🌱 **Status** | Terus belajar dan berkembang |
+| 👤 **Name** | SerpentSec Eclipsion Hunter |
+| 🐍 **Nickname** | Serpent |
+| 🎂 **Age** | 19 |
+| 📍 **From** | North Sumatra, Indonesia |
+| 🔐 **Main focus** | Red Team & Cybersecurity (Junior) |
+| 💻 **Development** | Web & Android Developer |
+| 🌱 **Status** | Always learning |
 
 ---
 
-## 🎨 Makna di Balik Logo
+## 🎨 The Meaning Behind the Crest
 
-| Elemen | Makna |
+| Element | Meaning |
 |:--|:--|
-| 🐍 **Ular merah (atas)** | *Serpent*: kelincahan dan ketelitian, bergerak cepat tapi tetap teliti |
-| 🟣 **Espeon (kiri, ungu)** | *Espeon Mind*: berpikir tajam, analitis, dan rendah hati |
-| ⚫ **Umbreon (kanan, hitam-emas)** | *Umbreon Shadow*: ketenangan, kesabaran, dan bergerak senyap |
-| 🔒 **Perisai & gembok (tengah)** | Pertahanan sistem: menjaga dan memperkuat keamanan |
-| 🌗 **Eclipse** | Dua sisi yang saling melengkapi, terang (Espeon) dan bayangan (Umbreon) |
-| 🔴 **Hunter** | Pemburu celah keamanan, demi memperkuat sistem |
+| 🐍 **Red serpent (top)** | **Serpent**: agility and precision, fast but careful |
+| 🟣 **Espeon (left, purple)** | **Espeon Mind**: sharp, analytical and humble thinking |
+| ⚫ **Umbreon (right, black and gold)** | **Umbreon Shadow**: calm, patience and moving quietly |
+| 🔒 **Shield and padlock (center)** | Defense: protecting and strengthening systems |
+| 🌗 **Eclipse** | Two sides in balance: light (Espeon) and shadow (Umbreon) |
+| 🔴 **Hunter** | A hunter of security flaws, in order to make systems stronger |
 
 ---
 
 ## ⚔️ Skills & Technologies
 
-### 🔴 Hacking & Cybersecurity
+> Percentages are estimates of my current proficiency and keep growing as I learn.
 
-| Teknologi | Penguasaan | Persen |
-|:--|:--|--:|
-| Reconnaissance | `███████░░░` | **70%** |
-| Web Security | `██████░░░░` | **65%** |
-| Vulnerability Assessment | `██████░░░░` | **65%** |
-| Penetration Testing | `██████░░░░` | **55%** |
-| Red Team Fundamentals | `██████░░░░` | **60%** |
-| Kali Linux | `████████░░` | **75%** |
-| Burp Suite | `██████░░░░` | **65%** |
-| Nmap | `███████░░░` | **70%** |
-| Nuclei | `██████░░░░` | **55%** |
-| SQLMap | `██████░░░░` | **55%** |
-| ffuf | `██████░░░░` | **55%** |
-| Metasploit | `█████░░░░░` | **50%** |
-| Wireshark | `██████░░░░` | **55%** |
-| Hydra | `█████░░░░░` | **50%** |
-| Hashcat | `████░░░░░░` | **45%** |
-| Subfinder | `██████░░░░` | **60%** |
-| WPScan | `██████░░░░` | **55%** |
+### 📈 Overview
+
+| Area | Overall |
+|:--|:--|
+| 🔴 Cybersecurity | `██████░░░░` **59%** |
+| 🟣 Web Development | `███████░░░` **72%** |
+| 🟡 Database & Backend | `██████░░░░` **65%** |
+| 🟢 Android & Mobile | `██████░░░░` **62%** |
+
+### 🔴 Cybersecurity
+
+**Core skills**
+
+| Technology | Proficiency |
+|:--|:--|
+| Reconnaissance | `███████░░░` **70%** |
+| Web Security | `██████░░░░` **65%** |
+| Vulnerability Assessment | `██████░░░░` **65%** |
+| Penetration Testing | `██████░░░░` **55%** |
+| Red Team Fundamentals | `██████░░░░` **60%** |
+
+**Tools**
+
+| Technology | Proficiency |
+|:--|:--|
+| Kali Linux | `████████░░` **75%** |
+| Nmap | `███████░░░` **70%** |
+| Burp Suite | `██████░░░░` **65%** |
+| Subfinder | `██████░░░░` **60%** |
+| Nuclei | `██████░░░░` **55%** |
+| SQLMap | `██████░░░░` **55%** |
+| ffuf | `██████░░░░` **55%** |
+| WPScan | `██████░░░░` **55%** |
+| Wireshark | `██████░░░░` **55%** |
+| Metasploit | `█████░░░░░` **50%** |
+| Hydra | `█████░░░░░` **50%** |
+| Hashcat | `████░░░░░░` **45%** |
 
 ### 🟣 Web Development
 
-| Teknologi | Penguasaan | Persen |
-|:--|:--|--:|
-| HTML | `█████████░` | **90%** |
-| CSS | `████████░░` | **85%** |
-| JavaScript | `████████░░` | **80%** |
-| TypeScript | `██████░░░░` | **55%** |
-| Bootstrap | `████████░░` | **85%** |
-| Tailwind CSS | `████████░░` | **75%** |
-| React | `██████░░░░` | **65%** |
-| Node.js | `██████░░░░` | **65%** |
-| PHP | `████████░░` | **80%** |
-| Laravel | `████████░░` | **75%** |
-| C# | `████░░░░░░` | **45%** |
-| .NET | `████░░░░░░` | **40%** |
-| Git & GitHub | `████████░░` | **75%** |
-| VS Code | `█████████░` | **90%** |
+| Technology | Proficiency |
+|:--|:--|
+| HTML | `█████████░` **90%** |
+| CSS | `████████░░` **85%** |
+| Bootstrap | `████████░░` **85%** |
+| JavaScript | `████████░░` **80%** |
+| PHP | `████████░░` **80%** |
+| Laravel | `████████░░` **75%** |
+| Tailwind CSS | `████████░░` **75%** |
+| React | `██████░░░░` **65%** |
+| Node.js | `██████░░░░` **65%** |
+| TypeScript | `██████░░░░` **55%** |
+| C# | `████░░░░░░` **45%** |
+| .NET | `████░░░░░░` **40%** |
+
+**Dev tools**
+
+| Technology | Proficiency |
+|:--|:--|
+| Git & GitHub | `████████░░` **75%** |
+| VS Code | `█████████░` **90%** |
 
 ### 🟡 Database & Backend
 
-| Teknologi | Penguasaan | Persen |
-|:--|:--|--:|
-| MySQL | `████████░░` | **80%** |
-| PostgreSQL | `██████░░░░` | **55%** |
-| MongoDB | `█████░░░░░` | **50%** |
-| Supabase | `██████░░░░` | **55%** |
-| Firebase | `██████░░░░` | **65%** |
-| XAMPP | `████████░░` | **85%** |
+| Technology | Proficiency |
+|:--|:--|
+| XAMPP | `████████░░` **85%** |
+| MySQL | `████████░░` **80%** |
+| Firebase | `██████░░░░` **65%** |
+| PostgreSQL | `██████░░░░` **55%** |
+| Supabase | `██████░░░░` **55%** |
+| MongoDB | `█████░░░░░` **50%** |
 
 ### 🟢 Android & Mobile
 
-| Teknologi | Penguasaan | Persen |
-|:--|:--|--:|
-| Java | `███████░░░` | **70%** |
-| Kotlin | `███████░░░` | **70%** |
-| Flutter | `██████░░░░` | **65%** |
-| Dart | `██████░░░░` | **65%** |
-| Android Studio | `████████░░` | **75%** |
-| Gradle | `██████░░░░` | **55%** |
-| C | `█████░░░░░` | **50%** |
-| C++ | `█████░░░░░` | **50%** |
-
-> Persentase adalah perkiraan tingkat penguasaan saya saat ini dan akan terus bertambah seiring belajar.
+| Technology | Proficiency |
+|:--|:--|
+| Android Studio | `████████░░` **75%** |
+| Java | `███████░░░` **70%** |
+| Kotlin | `███████░░░` **70%** |
+| Flutter | `██████░░░░` **65%** |
+| Dart | `██████░░░░` **65%** |
+| Gradle | `██████░░░░` **55%** |
+| C | `█████░░░░░` **50%** |
+| C++ | `█████░░░░░` **50%** |
 
 ---
 
-## 🌌 Filosofi
+## 🌌 Philosophy
 
 > *Intelligence without arrogance.*
 > *Stealth without recklessness.*
 > *Knowledge through continuous learning.*
 
-☀️ **Espeon**: Kecerdasan & Wawasan &nbsp;✦&nbsp; 🌙 **Umbreon**: Ketenangan & Kesabaran
+☀️ **Espeon**: Intelligence & Insight &nbsp;✦&nbsp; 🌙 **Umbreon**: Calm & Patience
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&title_color=C9A7FF&icon_color=F5C518" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true&title_color=C9A7FF" width="49%"/>
-</p>
+<div align="center">
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" width="70%"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&title_color=C9A7FF&icon_color=F5C518" width="420"/>
 
-<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true&title_color=C9A7FF" width="420"/>
+
+<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" width="500"/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SerpentSecHunter2006&bg_color=09090F&color=9B59B6&line=E63946&point=F5C518&area=true&hide_border=true" width="100%"/>
-</p>
+
+</div>
 
 ---
 
@@ -166,9 +182,7 @@ Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah 
 
 `LEARN` • `ANALYZE` • `TEST` • `IMPROVE`
 
-<br/>
-
-<img src="https://img.shields.io/badge/Terima_kasih_sudah_berkunjung-F5C518?style=for-the-badge&labelColor=09090F" />
+<img src="https://img.shields.io/badge/Thanks_for_visiting-F5C518?style=for-the-badge&labelColor=09090F" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:542A80,100:09090F&height=120&section=footer&animation=twinkling" width="100%"/>
 
