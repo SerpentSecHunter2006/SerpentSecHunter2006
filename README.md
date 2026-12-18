@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090F,40:542A80,100:E63946&height=220&section=header&text=SERPENTSEC&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECLIPSION%20HUNTER&descAlignY=60&descSize=20&descColor=F5C518" width="100%"/>
 
-<img src="assets/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Logo" width="180"/>
+<img src="Lambang%20Ular%20Siber%20Neon.png" alt="SerpentSec Logo" width="180"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=C9A7FF&center=true&vCenter=true&width=520&lines=%24+whoami+%3E+Red+Team+%7C+Web+%26+Mobile+Developer;%24+echo+%22Think+wisely%2C+move+quietly%2C+stay+humble%22;%24+status+%3E+always+learning" alt="Typing SVG" />
 
