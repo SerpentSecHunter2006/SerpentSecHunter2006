@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:542A80,100:9B59B6&height=180&section=header&text=SERPENTSEC&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ECLIPSION%20HUNTER&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:542A80,100:9B59B6&height=200&section=header&text=SERPENTSEC&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=ECLIPSION%20HUNTER&descAlignY=58&descSize=18" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest%20(1).png" alt="SerpentSec Logo" width="220"/>
 
 # 🐍 SERPENTSEC ECLIPSION HUNTER
 
-### `Red Team | Web & Mobile Developer`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=9B59B6&center=true&vCenter=true&width=600&lines=Red+Team+%7C+Web+%26+Mobile+Developer;Think+wisely%2C+move+quietly%2C+stay+humble;Learn+%E2%80%A2+Analyze+%E2%80%A2+Test+%E2%80%A2+Improve" alt="Typing SVG" />
 
 ☀️ **Espeon Mind** &nbsp;|&nbsp; 🌙 **Umbreon Shadow**
 
-*"Think wisely, move quietly, stay humble."*
+<img src="https://img.shields.io/badge/Red_Team-9B59B6?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<img src="https://img.shields.io/badge/Web_Developer-542A80?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/Android_Developer-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
 
 </div>
 
@@ -57,19 +61,19 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 | ☢️ Nuclei | Template-based vuln scanner | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 | 💉 SQLMap | SQL injection testing | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 | ⚡ ffuf | Fuzzing & content discovery | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| 💣 Metasploit | Exploitation framework | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 🦈 Wireshark | Packet analysis | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 🔑 Hydra | Brute-force auth testing | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 🔓 Hashcat | Password hash cracking | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
 | 🛰️ Subfinder | Subdomain enumeration | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 | 🔌 WPScan | WordPress scanner | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 💣 Metasploit | Exploitation framework | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🦈 Wireshark | Packet analysis | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🔑 Hydra | Auth testing | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🔓 Hashcat | Hash cracking | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
 
 ---
 
 ### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,php,laravel,git,github,vscode&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,php,laravel,cs,dotnet,git,github,vscode&theme=dark&perline=12" />
 </p>
 
 | Skill | Level | Progress | Status |
@@ -81,33 +85,22 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 | 🐘 PHP | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 | 🔴 Laravel | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 | 🔷 TypeScript | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Learning |
+| 🎯 C# (ASP.NET) | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Learning |
 
 ---
 
 ### 📱 Android Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle&theme=dark&perline=4" />
+<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,c,cpp&theme=dark&perline=6" />
 </p>
 
 | Skill | Level | Progress | Status |
 |:------|:-----:|:---------|:------:|
 | ☕ Java | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 | 🟪 Kotlin | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
-
----
-
-### ⚙️ C Family
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs&theme=dark&perline=3" />
-</p>
-
-| Skill | Level | Progress | Status |
-|:------|:-----:|:---------|:------:|
-| 🔧 C | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| ⚙️ C++ | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| 🎯 C# | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Learning |
+| 🔧 C (NDK) | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| ⚙️ C++ (NDK) | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 
 ---
 
@@ -125,10 +118,12 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=midnight-purple&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true" width="49%"/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true" width="70%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SerpentSecHunter2006&bg_color=09090F&color=9B59B6&line=542A80&point=ffffff&area=true&hide_border=true" width="95%"/>
 
 </div>
 
@@ -140,10 +135,8 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 
 `LEARN` • `ANALYZE` • `TEST` • `IMPROVE`
 
-**Always learning. Always improving.**
-
 <img src="https://img.shields.io/badge/Always-Learning-9B59B6?style=for-the-badge" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B59B6,50:542A80,100:09090F&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B59B6,50:542A80,100:09090F&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
