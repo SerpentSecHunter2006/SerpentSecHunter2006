@@ -36,40 +36,40 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 **Focus:** `Red Team Fundamentals` • `Web Security` • `Reconnaissance` • `Vulnerability Assessment` • `Penetration Testing Fundamentals`
 
 <p>
-<img src="https://img.shields.io/badge/Burp_Suite-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
 <img src="https://img.shields.io/badge/Nmap-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Nikto-542A80?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Nuclei-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Xray-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Dirb-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Dirsearch-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ParamSpider-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ffuf-542A80?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SQLMap-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ffuf-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Hydra-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hashcat-542A80?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Subfinder-542A80?style=for-the-badge" />
 <img src="https://img.shields.io/badge/WPScan-542A80?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Kali_Linux-542A80?style=for-the-badge&logo=kalilinux&logoColor=white" />
 </p>
 
-| Tool | Level | Progress | Status |
-|:-----|:-----:|:---------|:------:|
-| 🕷️ Burp Suite | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| 📡 Nmap | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
-| 🔎 Nikto | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| ☢️ Nuclei | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| 🧪 Xray | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 📂 Dirb | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
-| 🗂️ Dirsearch | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
-| 🧩 ParamSpider | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| ⚡ ffuf | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 💉 SQLMap | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
-| 🔌 WPScan | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| Tool | Fungsi | Level | Progress | Status |
+|:-----|:-------|:-----:|:---------|:------:|
+| 🕷️ Burp Suite | Web proxy & testing | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
+| 📡 Nmap | Network & port scanning | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Junior |
+| ☢️ Nuclei | Template-based vuln scanner | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 💉 SQLMap | SQL injection testing | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| ⚡ ffuf | Fuzzing & content discovery | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 💣 Metasploit | Exploitation framework | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🦈 Wireshark | Packet analysis | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🔑 Hydra | Brute-force auth testing | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🔓 Hashcat | Password hash cracking | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Junior |
+| 🛰️ Subfinder | Subdomain enumeration | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 🔌 WPScan | WordPress scanner | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
 
 ---
 
 ### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,git,github,vscode&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,php,laravel,git,github,vscode&theme=dark&perline=10" />
 </p>
 
 | Skill | Level | Progress | Status |
@@ -78,6 +78,8 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 | 🎨 CSS | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
 | ⚡ JavaScript | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
 | 🅱️ Bootstrap | 80% | 🟣🟣🟣🟣🟣🟣🟣🟣⚪⚪ | Good |
+| 🐘 PHP | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
+| 🔴 Laravel | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 | 🔷 TypeScript | 60% | 🟣🟣🟣🟣🟣🟣⚪⚪⚪⚪ | Learning |
 
 ---
@@ -92,6 +94,20 @@ I'm interested in cybersecurity, Red Team operations, and software development. 
 |:------|:-----:|:---------|:------:|
 | ☕ Java | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
 | 🟪 Kotlin | 70% | 🟣🟣🟣🟣🟣🟣🟣⚪⚪⚪ | Good |
+
+---
+
+### ⚙️ C Family
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs&theme=dark&perline=3" />
+</p>
+
+| Skill | Level | Progress | Status |
+|:------|:-----:|:---------|:------:|
+| 🔧 C | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| ⚙️ C++ | 50% | 🟣🟣🟣🟣🟣⚪⚪⚪⚪⚪ | Junior |
+| 🎯 C# | 40% | 🟣🟣🟣🟣⚪⚪⚪⚪⚪⚪ | Learning |
 
 ---
 
