@@ -2,11 +2,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090F,40:542A80,100:E63946&height=220&section=header&text=SERPENTSEC&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECLIPSION%20HUNTER&descAlignY=60&descSize=20&descColor=F5C518" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Logo" width="180"/>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=C9A7FF&center=true&vCenter=true&width=520&lines=%24+whoami+%3E+Red+Team+%7C+Web+%26+Mobile+Developer;%24+echo+%22Think+wisely%2C+move+quietly%2C+stay+humble%22;%24+status+%3E+always+learning" alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" alt="SerpentSec Logo" width="220"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=C9A7FF&center=true&vCenter=true&width=700&height=30&lines=Red+Team+%7C+Web+%26+Android+Developer;Think+wisely%2C+move+quietly%2C+stay+humble;Always+learning" alt="Typing SVG" />
+
+<br/>
 
 ☀️ **Espeon Mind** &nbsp;✦&nbsp; 🌙 **Umbreon Shadow**
+
+<br/>
 
 <img src="https://img.shields.io/badge/RED_TEAM-E63946?style=for-the-badge&logo=hackthebox&logoColor=white" />
 <img src="https://img.shields.io/badge/WEB_DEV-9B59B6?style=for-the-badge&logo=html5&logoColor=white" />
@@ -25,9 +33,9 @@ Perkenalkan, saya **SerpentSec Eclipsion Hunter**, yang biasa dipanggil **Serpen
 Saya menekuni dua bidang utama:
 
 - **Keamanan siber (Red Team):** belajar menguji keamanan sistem, mulai dari reconnaissance, penilaian kerentanan, hingga dasar-dasar penetration testing, selalu dengan izin dan secara etis.
-- **Pengembangan perangkat lunak:** membangun aplikasi **web** (HTML, CSS, JavaScript, PHP, Laravel, React, Node.js) dan **Android** (Java, Kotlin, Flutter).
+- **Pengembangan perangkat lunak:** membangun aplikasi **web** dan **Android**.
 
-Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah di pengembangan web serta Android. Saya masih terus belajar, terbuka untuk masukan, dan senang berdiskusi atau berkolaborasi. Silakan hubungi saya kapan saja. 😊
+Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah di pengembangan web serta Android. Saya masih terus belajar, terbuka untuk masukan, dan senang berdiskusi atau berkolaborasi. 😊
 
 | | |
 |:--|:--|
@@ -43,8 +51,6 @@ Saat ini saya berada di level **Junior** di bidang keamanan, dan level menengah 
 
 ## 🎨 Makna di Balik Logo
 
-Logo SerpentSec menggabungkan tiga sosok utama dan satu perisai di tengah. Setiap elemen punya makna sendiri:
-
 | Elemen | Makna |
 |:--|:--|
 | 🐍 **Ular merah (atas)** | *Serpent*: kelincahan dan ketelitian, bergerak cepat tapi tetap teliti |
@@ -54,71 +60,76 @@ Logo SerpentSec menggabungkan tiga sosok utama dan satu perisai di tengah. Setia
 | 🌗 **Eclipse** | Dua sisi yang saling melengkapi, terang (Espeon) dan bayangan (Umbreon) |
 | 🔴 **Hunter** | Pemburu celah keamanan, demi memperkuat sistem |
 
-Warna ungu, merah, hitam, dan emas di logo juga dipakai sebagai palet visual profil ini.
-
 ---
 
 ## ⚔️ Skills & Technologies
 
 ### 🔴 Hacking & Cybersecurity
 
-`Red Team Fundamentals` • `Web Security` • `Reconnaissance` • `Vulnerability Assessment` • `Penetration Testing`
-
-<p align="center">
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-09090F?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Nuclei-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SQLMap-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ffuf-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Hydra-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hashcat-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Subfinder-09090F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/WPScan-09090F?style=for-the-badge" />
-</p>
-
-<p align="center">
-<img src="assets/skills-hacking.svg" alt="Hacking skills" width="100%"/>
-</p>
-
----
+| Teknologi | Penguasaan | Persen |
+|:--|:--|--:|
+| Reconnaissance | `███████░░░` | **70%** |
+| Web Security | `██████░░░░` | **65%** |
+| Vulnerability Assessment | `██████░░░░` | **65%** |
+| Penetration Testing | `██████░░░░` | **55%** |
+| Red Team Fundamentals | `██████░░░░` | **60%** |
+| Kali Linux | `████████░░` | **75%** |
+| Burp Suite | `██████░░░░` | **65%** |
+| Nmap | `███████░░░` | **70%** |
+| Nuclei | `██████░░░░` | **55%** |
+| SQLMap | `██████░░░░` | **55%** |
+| ffuf | `██████░░░░` | **55%** |
+| Metasploit | `█████░░░░░` | **50%** |
+| Wireshark | `██████░░░░` | **55%** |
+| Hydra | `█████░░░░░` | **50%** |
+| Hashcat | `████░░░░░░` | **45%** |
+| Subfinder | `██████░░░░` | **60%** |
+| WPScan | `██████░░░░` | **55%** |
 
 ### 🟣 Web Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,nodejs,php,laravel,cs,dotnet,git,github,vscode&theme=dark&perline=8" />
-</p>
+| Teknologi | Penguasaan | Persen |
+|:--|:--|--:|
+| HTML | `█████████░` | **90%** |
+| CSS | `████████░░` | **85%** |
+| JavaScript | `████████░░` | **80%** |
+| TypeScript | `██████░░░░` | **55%** |
+| Bootstrap | `████████░░` | **85%** |
+| Tailwind CSS | `████████░░` | **75%** |
+| React | `██████░░░░` | **65%** |
+| Node.js | `██████░░░░` | **65%** |
+| PHP | `████████░░` | **80%** |
+| Laravel | `████████░░` | **75%** |
+| C# | `████░░░░░░` | **45%** |
+| .NET | `████░░░░░░` | **40%** |
+| Git & GitHub | `████████░░` | **75%** |
+| VS Code | `█████████░` | **90%** |
 
-<p align="center">
-<img src="assets/skills-web.svg" alt="Web skills" width="100%"/>
-</p>
+### 🟡 Database & Backend
 
----
+| Teknologi | Penguasaan | Persen |
+|:--|:--|--:|
+| MySQL | `████████░░` | **80%** |
+| PostgreSQL | `██████░░░░` | **55%** |
+| MongoDB | `█████░░░░░` | **50%** |
+| Supabase | `██████░░░░` | **55%** |
+| Firebase | `██████░░░░` | **65%** |
+| XAMPP | `████████░░` | **85%** |
 
-### 🟡 Database & Backend Services
+### 🟢 Android & Mobile
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase&theme=dark&perline=5" />
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
-</p>
+| Teknologi | Penguasaan | Persen |
+|:--|:--|--:|
+| Java | `███████░░░` | **70%** |
+| Kotlin | `███████░░░` | **70%** |
+| Flutter | `██████░░░░` | **65%** |
+| Dart | `██████░░░░` | **65%** |
+| Android Studio | `████████░░` | **75%** |
+| Gradle | `██████░░░░` | **55%** |
+| C | `█████░░░░░` | **50%** |
+| C++ | `█████░░░░░` | **50%** |
 
-<p align="center">
-<img src="assets/skills-database.svg" alt="Database skills" width="100%"/>
-</p>
-
----
-
-### 🟢 Android & Mobile Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,kotlin,flutter,dart,androidstudio,gradle,firebase,c,cpp&theme=dark&perline=9" />
-</p>
-
-<p align="center">
-<img src="assets/skills-mobile.svg" alt="Mobile skills" width="100%"/>
-</p>
+> Persentase adalah perkiraan tingkat penguasaan saya saat ini dan akan terus bertambah seiring belajar.
 
 ---
 
@@ -128,19 +139,19 @@ Warna ungu, merah, hitam, dan emas di logo juga dipakai sebagai palet visual pro
 > *Stealth without recklessness.*
 > *Knowledge through continuous learning.*
 
-☀️ **Espeon** — Kecerdasan & Wawasan &nbsp;✦&nbsp; 🌙 **Umbreon** — Ketenangan & Kesabaran
+☀️ **Espeon**: Kecerdasan & Wawasan &nbsp;✦&nbsp; 🌙 **Umbreon**: Ketenangan & Kesabaran
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&title_color=C9A7FF&icon_color=F5C518" width="400"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true&title_color=C9A7FF" width="320"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SerpentSecHunter2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&title_color=C9A7FF&icon_color=F5C518" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true&title_color=C9A7FF" width="49%"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" width="500"/>
+<img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" width="70%"/>
 </p>
 
 <p align="center">
@@ -154,6 +165,8 @@ Warna ungu, merah, hitam, dan emas di logo juga dipakai sebagai palet visual pro
 ### 🌗 SERPENTSEC ECLIPSION HUNTER
 
 `LEARN` • `ANALYZE` • `TEST` • `IMPROVE`
+
+<br/>
 
 <img src="https://img.shields.io/badge/Terima_kasih_sudah_berkunjung-F5C518?style=for-the-badge&labelColor=09090F" />
 
