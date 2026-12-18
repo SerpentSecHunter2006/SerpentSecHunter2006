@@ -1,21 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090F,45:542A80,100:E63946&text=SERPENTSEC&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=ECLIPSION%20HUNTER&descSize=21&descColor=F5C518&descAlignY=59&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090F,45:542A80,100:E63946&text=SERPENTSEC&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=ECLIPSION%20HUNTER&descSize=21&descColor=F5C518&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" width="230" alt="SerpentSec Eclipsion Hunter Crest" />
+<img src="https://raw.githubusercontent.com/SerpentSecHunter2006/SerpentSecHunter2006/main/Neon%20Cyber%20Serpent%20Crest.png" width="220" alt="SerpentSec Eclipsion Hunter" />
 
-# SERPENTSEC ECLIPSION HUNTER
+<h1>SERPENTSEC ECLIPSION HUNTER</h1>
 
-### Red Team Learner · Web Developer · Android Developer
+<h3>Red Team Learner · Web Developer · Android Developer</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1500&color=C9A7FF&center=true&vCenter=true&width=520&lines=Think+wisely%2C+move+quietly%2C+stay+humble.;Learn+continuously.+Build+responsibly.;Understand+the+system.+Strengthen+its+security." />
-
-<br/>
-
-☀️ **ESPEON MIND** &nbsp; ✦ &nbsp; 🌙 **UMBREON SHADOW**
 
 <br/>
 
@@ -25,149 +21,128 @@
 
 <br/><br/>
 
-*"A hunter of security flaws, in order to make systems stronger."*
+**☀️ ESPEON MIND** &nbsp; ✦ &nbsp; **🌙 UMBREON SHADOW**
+
+*"Think wisely, move quietly, stay humble."*
 
 </div>
 
 ---
 
-## 01. About Me
+## 01 — PROFILE
 
 Hello, everyone!
 
-I'm **SerpentSec Eclipsion Hunter**, also known as **Serpent**, from **North Sumatra, Indonesia**.
+I'm **SerpentSec Eclipsion Hunter**, from **North Sumatra, Indonesia**.
 
-I'm interested in two complementary fields: **Cybersecurity** and **Software Development**.
+I have an interest in Cybersecurity and Software Development. My focus is understanding how systems work, developing useful applications, and learning how to identify and improve security weaknesses.
 
-My journey focuses on understanding how systems work, how applications are developed, and how their security can be improved.
-
-| Profile | Information |
+| INFORMATION | DETAILS |
 |:--|:--|
-| **Identity** | SerpentSec Eclipsion Hunter |
-| **Nickname** | Serpent |
-| **Origin** | North Sumatra, Indonesia |
-| **Security Focus** | Red Team & Web Security |
-| **Development Focus** | Web & Android Development |
-| **Mindset** | Always Learning, Always Improving |
+| Name | SerpentSec Eclipsion Hunter |
+| Origin | North Sumatra, Indonesia |
+| Main Interest | Cybersecurity |
+| Security Focus | Red Team & Web Security |
+| Development | Web & Android |
+| Current Mindset | Always Learning |
 
-### My Approach
+### Areas of Interest
 
-- 🔴 **Cybersecurity:** Learning reconnaissance, web security, vulnerability assessment, and penetration testing fundamentals.
-- 🌐 **Web Development:** Exploring frontend and backend technologies.
-- 📱 **Android Development:** Building and learning mobile applications.
-- 🧠 **Continuous Learning:** Improving through practice, research, and experimentation.
-
-I don't claim to know everything. I believe every project, experiment, and mistake is an opportunity to become better.
+- **Cybersecurity:** Reconnaissance, Web Security, Vulnerability Assessment and Red Team fundamentals.
+- **Web Development:** Frontend, Backend and Web Application Development.
+- **Android Development:** Mobile Application Development.
+- **Continuous Learning:** Research, experimentation and practical projects.
 
 ---
 
-## 02. Identity & Philosophy
+## 02 — IDENTITY & PHILOSOPHY
 
-My identity represents a balance between intelligence, patience, precision, and responsibility.
-
-<div align="center">
-
-| Symbol | Meaning |
-|:---:|:---|
-| ☀️ **Espeon Mind** | Intelligence, intuition, analysis, and understanding. |
-| 🌙 **Umbreon Shadow** | Patience, stealth, discipline, and calmness. |
-| 🔒 **Shield & Lock** | Protection, responsibility, and stronger systems. |
-| 🌗 **Eclipsion** | Balance between two different strengths. |
-| 🎯 **Hunter** | Finding weaknesses to help make systems stronger. |
-
-</div>
-
-### Personal Philosophy
+My identity represents the balance between intelligence, patience and precision.
 
 <div align="center">
 
-**THINK WISELY**
-
-Understand before making a move.
-
-**MOVE QUIETLY**
-
-Let discipline and results speak.
-
-**STAY HUMBLE**
-
-There is always something new to learn.
+| SYMBOL | PHILOSOPHY |
+|:--:|:--|
+| ☀️ **ESPEON** | Intelligence, intuition, analysis and insight. |
+| 🌙 **UMBREON** | Patience, discipline, stealth and composure. |
+| 🔒 **SHIELD** | Protection, responsibility and security. |
+| 🌗 **ECLIPSION** | Balance between different strengths. |
 
 <br/>
 
-`INTELLIGENCE` ✦ `PATIENCE` ✦ `PRECISION` ✦ `HUMILITY`
+### THREE PRINCIPLES
+
+**THINK WISELY**  
+Understand before making a move.
+
+**MOVE QUIETLY**  
+Let discipline and results speak.
+
+**STAY HUMBLE**  
+There is always something new to learn.
 
 </div>
 
 ---
 
-## 03. Skills & Technologies
+## 03 — TECHNICAL SKILLS
 
-> Skill percentages are personal estimates of my current proficiency. They represent my learning progress, not official certifications or standardized assessments.
+<sub>Personal estimates of current proficiency. Percentages represent self-assessed learning progress, not certifications or standardized test results.</sub>
 
-### 📊 Overall Proficiency
+### 03.1 — CYBERSECURITY
 
-| Area | Proficiency | Progress |
-|:--|--:|:--|
-| 🔴 Cybersecurity | **59%** | `██████░░░░` |
-| 🟣 Web Development | **72%** | `███████░░░` |
-| 🟡 Database & Backend | **65%** | `██████░░░░` |
-| 🟢 Android & Mobile | **62%** | `██████░░░░` |
+**Security Knowledge**
 
----
-
-### 🔴 03.1 Cybersecurity & Red Team
-
-**Core Knowledge**
-
-| Skill | Proficiency | Progress |
-|:--|--:|:--|
-| Reconnaissance | **70%** | `███████░░░` |
-| Web Security | **65%** | `██████░░░░` |
-| Vulnerability Assessment | **65%** | `██████░░░░` |
-| Red Team Fundamentals | **60%** | `██████░░░░` |
-| Penetration Testing | **55%** | `██████░░░░` |
+| SKILL | PROFICIENCY |
+|:--|:--:|
+| Reconnaissance | ![70%](https://img.shields.io/badge/70%25-70%25-9B59B6?style=flat-square) |
+| Web Security | ![65%](https://img.shields.io/badge/65%25-65%25-9B59B6?style=flat-square) |
+| Vulnerability Assessment | ![65%](https://img.shields.io/badge/65%25-65%25-9B59B6?style=flat-square) |
+| Red Team Fundamentals | ![60%](https://img.shields.io/badge/60%25-60%25-9B59B6?style=flat-square) |
+| Penetration Testing | ![55%](https://img.shields.io/badge/55%25-55%25-9B59B6?style=flat-square) |
 
 **Security Tools**
 
-| Tool | Proficiency | Progress |
-|:--|--:|:--|
-| Kali Linux | **75%** | `████████░░` |
-| Nmap | **70%** | `███████░░░` |
-| Burp Suite | **65%** | `██████░░░░` |
-| Subfinder | **60%** | `██████░░░░` |
-| Nuclei | **55%** | `██████░░░░` |
-| SQLMap | **55%** | `██████░░░░` |
-| ffuf | **55%** | `██████░░░░` |
-| WPScan | **55%** | `██████░░░░` |
-| Wireshark | **55%** | `██████░░░░` |
-| Metasploit | **50%** | `█████░░░░░` |
-| Hydra | **50%** | `█████░░░░░` |
-| Hashcat | **45%** | `████░░░░░░` |
+| TOOL | PROFICIENCY |
+|:--|:--:|
+| Kali Linux | ![75%](https://img.shields.io/badge/75%25-75%25-E63946?style=flat-square) |
+| Nmap | ![70%](https://img.shields.io/badge/70%25-70%25-E63946?style=flat-square) |
+| Burp Suite | ![65%](https://img.shields.io/badge/65%25-65%25-E63946?style=flat-square) |
+| Subfinder | ![60%](https://img.shields.io/badge/60%25-60%25-E63946?style=flat-square) |
+| Nuclei | ![55%](https://img.shields.io/badge/55%25-55%25-E63946?style=flat-square) |
+| SQLMap | ![55%](https://img.shields.io/badge/55%25-55%25-E63946?style=flat-square) |
+| ffuf | ![55%](https://img.shields.io/badge/55%25-55%25-E63946?style=flat-square) |
+| WPScan | ![55%](https://img.shields.io/badge/55%25-55%25-E63946?style=flat-square) |
+| Wireshark | ![55%](https://img.shields.io/badge/55%25-55%25-E63946?style=flat-square) |
+| Metasploit | ![50%](https://img.shields.io/badge/50%25-50%25-E63946?style=flat-square) |
+| Hydra | ![50%](https://img.shields.io/badge/50%25-50%25-E63946?style=flat-square) |
+| Hashcat | ![45%](https://img.shields.io/badge/45%25-45%25-E63946?style=flat-square) |
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" />
+</div>
 
 ---
 
-### 🟣 03.2 Web Development
+### 03.2 — WEB DEVELOPMENT
 
-| Technology | Proficiency | Progress |
-|:--|--:|:--|
-| HTML | **90%** | `█████████░` |
-| CSS | **85%** | `████████░░` |
-| Bootstrap | **85%** | `████████░░` |
-| JavaScript | **80%** | `████████░░` |
-| PHP | **80%** | `████████░░` |
-| Laravel | **75%** | `████████░░` |
-| Tailwind CSS | **75%** | `████████░░` |
-| React | **65%** | `██████░░░░` |
-| Node.js | **65%** | `██████░░░░` |
-| TypeScript | **55%** | `██████░░░░` |
-| C# | **45%** | `████░░░░░░` |
-| .NET | **40%** | `████░░░░░░` |
-| Git | **75%** | `████████░░` |
-| GitHub | **75%** | `████████░░` |
-| VS Code | **90%** | `█████████░` |
-
-**Technology Stack**
+| TECHNOLOGY | PROFICIENCY |
+|:--|:--:|
+| HTML | ![90%](https://img.shields.io/badge/90%25-90%25-542A80?style=flat-square) |
+| CSS | ![85%](https://img.shields.io/badge/85%25-85%25-542A80?style=flat-square) |
+| Bootstrap | ![85%](https://img.shields.io/badge/85%25-85%25-542A80?style=flat-square) |
+| JavaScript | ![80%](https://img.shields.io/badge/80%25-80%25-542A80?style=flat-square) |
+| PHP | ![80%](https://img.shields.io/badge/80%25-80%25-542A80?style=flat-square) |
+| Laravel | ![75%](https://img.shields.io/badge/75%25-75%25-542A80?style=flat-square) |
+| Tailwind CSS | ![75%](https://img.shields.io/badge/75%25-75%25-542A80?style=flat-square) |
+| React | ![65%](https://img.shields.io/badge/65%25-65%25-542A80?style=flat-square) |
+| Node.js | ![65%](https://img.shields.io/badge/65%25-65%25-542A80?style=flat-square) |
+| TypeScript | ![55%](https://img.shields.io/badge/55%25-55%25-542A80?style=flat-square) |
+| C# | ![45%](https://img.shields.io/badge/45%25-45%25-542A80?style=flat-square) |
+| .NET | ![40%](https://img.shields.io/badge/40%25-40%25-542A80?style=flat-square) |
+| Git | ![75%](https://img.shields.io/badge/75%25-75%25-542A80?style=flat-square) |
+| GitHub | ![75%](https://img.shields.io/badge/75%25-75%25-542A80?style=flat-square) |
+| VS Code | ![90%](https://img.shields.io/badge/90%25-90%25-542A80?style=flat-square) |
 
 <div align="center">
 
@@ -177,18 +152,16 @@ There is always something new to learn.
 
 ---
 
-### 🟡 03.3 Database & Backend
+### 03.3 — DATABASE & BACKEND
 
-| Technology | Proficiency | Progress |
-|:--|--:|:--|
-| XAMPP | **85%** | `████████░░` |
-| MySQL | **80%** | `████████░░` |
-| Firebase | **65%** | `██████░░░░` |
-| PostgreSQL | **55%** | `██████░░░░` |
-| Supabase | **55%** | `██████░░░░` |
-| MongoDB | **50%** | `█████░░░░░` |
-
-**Database Stack**
+| TECHNOLOGY | PROFICIENCY |
+|:--|:--:|
+| XAMPP | ![85%](https://img.shields.io/badge/85%25-85%25-D69E2E?style=flat-square) |
+| MySQL | ![80%](https://img.shields.io/badge/80%25-80%25-D69E2E?style=flat-square) |
+| Firebase | ![65%](https://img.shields.io/badge/65%25-65%25-D69E2E?style=flat-square) |
+| PostgreSQL | ![55%](https://img.shields.io/badge/55%25-55%25-D69E2E?style=flat-square) |
+| Supabase | ![55%](https://img.shields.io/badge/55%25-55%25-D69E2E?style=flat-square) |
+| MongoDB | ![50%](https://img.shields.io/badge/50%25-50%25-D69E2E?style=flat-square) |
 
 <div align="center">
 
@@ -198,30 +171,28 @@ There is always something new to learn.
 
 ---
 
-### 🟢 03.4 Android & Mobile Development
+### 03.4 — ANDROID & MOBILE DEVELOPMENT
 
-| Technology | Proficiency | Progress |
-|:--|--:|:--|
-| Android Studio | **75%** | `████████░░` |
-| Java | **70%** | `███████░░░` |
-| Kotlin | **70%** | `███████░░░` |
-| Flutter | **65%** | `██████░░░░` |
-| Dart | **65%** | `██████░░░░` |
-| Gradle | **55%** | `██████░░░░` |
-| C | **50%** | `█████░░░░░` |
-| C++ | **50%** | `█████░░░░░` |
-
-**Mobile Stack**
+| TECHNOLOGY | PROFICIENCY |
+|:--|:--:|
+| Android Studio | ![75%](https://img.shields.io/badge/75%25-75%25-219653?style=flat-square) |
+| Java | ![70%](https://img.shields.io/badge/70%25-70%25-219653?style=flat-square) |
+| Kotlin | ![70%](https://img.shields.io/badge/70%25-70%25-219653?style=flat-square) |
+| Flutter | ![65%](https://img.shields.io/badge/65%25-65%25-219653?style=flat-square) |
+| Dart | ![65%](https://img.shields.io/badge/65%25-65%25-219653?style=flat-square) |
+| Gradle | ![55%](https://img.shields.io/badge/55%25-55%25-219653?style=flat-square) |
+| C | ![50%](https://img.shields.io/badge/50%25-50%25-219653?style=flat-square) |
+| C++ | ![50%](https://img.shields.io/badge/50%25-50%25-219653?style=flat-square) |
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,flutter,dart,gradle&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,flutter,dart,gradle,c,cpp&theme=dark" />
 
 </div>
 
 ---
 
-## 04. GitHub Statistics
+## 04 — GITHUB ANALYTICS
 
 <div align="center">
 
@@ -229,11 +200,11 @@ There is always something new to learn.
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerpentSecHunter2006&layout=compact&theme=midnight-purple&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=SerpentSecHunter2006&theme=midnight-purple&hide_border=true&ring=E63946&fire=F5C518&currStreakLabel=C9A7FF" />
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SerpentSecHunter2006&bg_color=09090F&color=C9A7FF&line=E63946&point=F5C518&area=true&hide_border=true" width="100%" />
 
@@ -241,26 +212,30 @@ There is always something new to learn.
 
 ---
 
-## 05. Current Mission
+## 05 — CURRENT OBJECTIVES
 
-- [ ] Improve web application security knowledge.
-- [ ] Practice authorized security testing in legal environments.
-- [ ] Build useful and functional web applications.
-- [ ] Improve Android development skills.
-- [ ] Explore new programming languages and technologies.
-- [ ] Document projects, experiments, and lessons learned.
+| STATUS | OBJECTIVE |
+|:--:|:--|
+| 📚 | Deepen web application security knowledge |
+| 🔐 | Practice authorized security assessments |
+| 💻 | Build useful web applications |
+| 📱 | Improve Android development |
+| 🧠 | Explore new technologies |
+| 📝 | Document projects and learning experiences |
 
 ---
 
-## 06. Connect & Collaborate
-
-I'm open to learning, exchanging ideas, discussing technology, and collaborating on meaningful projects.
+## 06 — CONNECT
 
 <div align="center">
 
 <a href="https://github.com/SerpentSecHunter2006">
 <img src="https://img.shields.io/badge/GitHub-SerpentSecHunter2006-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+<br/><br/>
+
+**Open to learning, sharing knowledge and meaningful collaboration.**
 
 </div>
 
@@ -270,9 +245,9 @@ I'm open to learning, exchanging ideas, discussing technology, and collaborating
 
 # SERPENTSEC ECLIPSION HUNTER
 
-### Think wisely. Move quietly. Stay humble.
+### THINK WISELY · MOVE QUIETLY · STAY HUMBLE
 
-`LEARN` · `ANALYZE` · `BUILD` · `TEST` · `IMPROVE`
+`LEARN` &nbsp; `ANALYZE` &nbsp; `BUILD` &nbsp; `TEST` &nbsp; `IMPROVE`
 
 <br/>
 
